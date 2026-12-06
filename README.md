@@ -11,15 +11,17 @@ Multi-language solutions for Advent of Code 2025 in Go, Python, and TypeScript.
 
 ### Running Solutions
 
-Using Make:
+Using Make (targets are prefixed with the year):
 ```bash
-make python-d1p1    # Python - Day 1 Part 1
-make python-d1p2    # Python - Day 1 Part 2
-make go-d1p1        # Go - Day 1 Part 1
-make go-d1p2        # Go - Day 1 Part 2
-make ts-d1p1        # TypeScript - Day 1 Part 1
-make ts-d1p2        # TypeScript - Day 1 Part 2
+make 2025-python-d1p1    # 2025 Python - Day 1 Part 1
+make 2025-python-d1p2    # 2025 Python - Day 1 Part 2
+make 2025-go-d1p1        # 2025 Go - Day 1 Part 1
+make 2025-go-d1p2        # 2025 Go - Day 1 Part 2
+make 2025-ts-d1p1        # 2025 TypeScript - Day 1 Part 1
+make 2025-ts-d1p2        # 2025 TypeScript - Day 1 Part 2
 ```
+
+2026 uses the same pattern, e.g. `make 2026-python-d1p1`.
 
 Or directly:
 ```bash
@@ -37,6 +39,11 @@ cd 2025/ts && pnpm start d1p1
 
 ```
 2025/
+├── python/      # Python solutions
+├── go/          # Go solutions
+└── ts/          # TypeScript solutions
+
+2026/
 ├── python/      # Python solutions
 ├── go/          # Go solutions
 └── ts/          # TypeScript solutions
